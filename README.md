@@ -14,9 +14,7 @@
 
 ### 𝐒𝐨𝐛𝐫𝐞
 
-Desenvolvedor backend com foco em **Node.js e TypeScript**. Nos meus projetos trabalhei com locking pessimista para evitar race conditions, cache com Redis, integração com APIs externas e fila de entrega com retry e backoff exponencial.
-
-Antes de programar, fui técnico de enfermagem em UTI neonatal (2021 a 2023). Cursando Ciência da Computação na UNIP, com conclusão prevista para dezembro de 2026. Em busca da minha primeira oportunidade como dev backend júnior ou estágio.
+Desenvolvedor backend focado em **Node.js e TypeScript**, construindo APIs com fila, cache e controle de concorrência. 
 
 ---
 
